@@ -173,6 +173,80 @@
             margin-right: auto;
         }
 
+        .contact-form-section {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .contact-form-section h2 {
+            font-size: 2rem;
+            color: #007bff;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .form-submit-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .form-submit-btn:hover {
+            background-color: #0056b3;
+        }
+
+        .success-message {
+            display: none;
+            background-color: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
         footer {
             text-align: center;
             padding: 1rem;
@@ -195,6 +269,14 @@
 
             .skills-grid {
                 grid-template-columns: 1fr;
+            }
+
+            .contact-form-section {
+                padding: 1.5rem;
+            }
+
+            .contact-form-section h2 {
+                font-size: 1.5rem;
             }
         }
     </style>
@@ -284,6 +366,44 @@
         <a href="mailto:manuhamann@gmail.com" class="contact-btn">E-Mail senden</a>
         <a href="https://linkedin.com/in/manuela-hamann" class="contact-btn" style="margin-left: 0.5rem;">LinkedIn</a>
     </section>
+
+    <section style="max-width: 1200px; margin: 0 auto; padding: 3rem 1rem;" class="contact-form-section">
+        <h2>Kontaktformular</h2>
+        <form id="contactForm" method="POST" action="https://formspree.io/f/mzdyawlk">
+            <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-Mail-Adresse *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Betreff *</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Nachricht *</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="form-submit-btn">Nachricht senden</button>
+            <div class="success-message" id="successMessage">
+                ✓ Vielen Dank! Ihre Nachricht wurde erfolgreich versendet. Ich werde mich in Kürze bei Ihnen melden.
+            </div>
+        </form>
+    </section>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            setTimeout(function() {
+                document.getElementById('successMessage').style.display = 'block';
+                document.getElementById('contactForm').reset();
+                setTimeout(function() {
+                    document.getElementById('successMessage').style.display = 'none';
+                }, 5000);
+            }, 500);
+        });
+    </script>
 
     <footer>
         <p>&copy; 2024 Manuela Hamann. Alle Rechte vorbehalten.</p>
