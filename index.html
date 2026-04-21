@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuela Hamann - Marketing & Kommunikation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #007bff;
+            margin-bottom: 0.5rem;
+        }
+
+        header h2 {
+            font-size: 1.5rem;
+            color: #666;
+            font-weight: 300;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            color: #007bff;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .about {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .skills {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .skill-card h3 {
+            color: #007bff;
+            margin-bottom: 0.5rem;
+        }
+
+        .cv {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .cv-item {
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+            border-left: 3px solid #007bff;
+        }
+
+        .cv-item h3 {
+            color: #007bff;
+            margin-bottom: 0.5rem;
+        }
+
+        .documents {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .document-list {
+            list-style: none;
+        }
+
+        .document-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .document-list a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .document-list a:hover {
+            text-decoration: underline;
+        }
+
+        .contact {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        .contact h2 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background-color: white;
+            color: #007bff;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background-color: #e9ecef;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #ffffff;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header h2 {
+                font-size: 1.2rem;
+            }
+
+            section {
+                padding: 2rem 1rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Manuela Hamann</h1>
+        <h2>Marketing & Kommunikation</h2>
+    </header>
+
+    <section id="about" class="about">
+        <h2>Über mich</h2>
+        <p>Hier steht ein kurzer Text über mich. Ich bin leidenschaftlich in den Bereichen Marketing und Kommunikation tätig und bringe jahrelange Erfahrung mit. [Platzhaltertext - bitte ersetzen Sie diesen Absatz mit Ihrem persönlichen Text.]</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Was ich kann</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>✍️ Texten</h3>
+                <p>Kreatives Schreiben für verschiedene Medien und Zielgruppen.</p>
+            </div>
+            <div class="skill-card">
+                <h3>📱 Social Media</h3>
+                <p>Strategische Planung und Management von Social-Media-Kampagnen.</p>
+            </div>
+            <div class="skill-card">
+                <h3>📊 Kampagnenplanung</h3>
+                <p>Entwicklung und Umsetzung effektiver Marketingkampagnen.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cv" class="cv">
+        <h2>Lebenslauf</h2>
+        <div class="cv-item">
+            <h3>Ausbildung</h3>
+            <p>[Platzhalter: Beschreiben Sie hier Ihre Ausbildung, z.B. Studium, Abschlüsse, Zertifikate.]</p>
+        </div>
+        <div class="cv-item">
+            <h3>Berufserfahrung</h3>
+            <p>[Platzhalter: Listen Sie hier Ihre relevanten Berufserfahrungen auf, z.B. Positionen, Unternehmen, Zeiträume.]</p>
+        </div>
+    </section>
+
+    <section id="documents" class="documents">
+        <h2>Zeugnisse & Dokumente</h2>
+        <ul class="document-list">
+            <li><a href="#">[Platzhalter: Arbeitszeugnis 1 - PDF-Link]</a></li>
+            <li><a href="#">[Platzhalter: Arbeitszeugnis 2 - PDF-Link]</a></li>
+            <li><a href="#">[Platzhalter: Zertifikat - PDF-Link]</a></li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Kontakt</h2>
+        <a href="mailto:manuela.hamann@example.com" class="contact-btn">E-Mail senden</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Manuela Hamann. Alle Rechte vorbehalten.</p>
+    </footer>
+</body>
+</html>
